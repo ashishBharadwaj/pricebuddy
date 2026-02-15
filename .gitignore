@@ -1,0 +1,49 @@
+# PriceBuddy - Git Ignore
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Database directory (contains MySQL data)
+database/
+
+# Storage directory (contains app data, logs, etc.)
+storage/
+!storage/.gitkeep
+
+# Backup files
+*.tar.gz
+*.zip
+backup/
+backups/
+
+# Logs
+*.log
+logs/
+
+# Laravel specific
+/vendor/
+/node_modules/
+/public/hot
+/public/storage
+/bootstrap/cache
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Docker
+docker-compose.override.yml
+
+# Tailscale info (contains IP addresses)
+TAILSCALE-INFO.txt
